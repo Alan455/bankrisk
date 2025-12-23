@@ -14,7 +14,6 @@ L'analisi ha rivelato quattro segnali premonitori (Red Flags) principali:
 3.  **Finalità del Credito:** I prestiti erogati per scopi "immateriali" o speculativi (es. *Education*, *Business*) risultano statisticamente più rischiosi rispetto a quelli per beni tangibili (es. *Radio/TV*, *Auto*).
 4.  **Housing:** La proprietà immobiliare funge da indicatore di stabilità; chi vive in affitto o in alloggi gratuiti presenta una vulnerabilità finanziaria maggiore.
 
-`![Dashboard Risultati](./analisi_rischio_credito.png)`
 ---
 
 ### 🛠️ Tech Stack & Metodologia
@@ -35,4 +34,5 @@ L'analisi ha rivelato quattro segnali premonitori (Red Flags) principali:
 ### 🚀 Come replicare l'analisi
 1. Clona il repository:
    ```bash
+
    git clone [https://github.com/TUO-USERNAME/Financial-Risk-Analysis.git](https://github.com/TUO-USERNAME/Financial-Risk-Analysis.git)
